@@ -35,6 +35,7 @@ enum 🗒️StaticInfo {
 #if os(iOS)
 extension 🗒️StaticInfo {
     static let versionInfos: [(version: String, date: String)] = [
+        ("1.9", "2026-12-29"),
         ("1.8", "2026-10-18"),
         ("1.6", "2024-01-29"),
         ("1.5.1", "2023-11-10"),
@@ -169,6 +170,7 @@ extension 🗒️StaticInfo {
 #elseif os(visionOS)
 extension 🗒️StaticInfo {
     static let versionInfos: [(version: String, date: String)] = [
+        ("1.9", "2026-12-29"),
         ("1.7", "2026-01-05"),
         ("1.6.1", "2024-06-19"),
         ("1.6", "2024-01-28"),

@@ -74,6 +74,7 @@ private extension 📣ADView {
         }
         .modifier(Self.PurchasedEffect())
         .navigationTitle(.init("AD", tableName: "🌐AD&InAppPurchase"))
+        .modifier(Self.CenterTitle())
 #if os(visionOS)
         .toolbar {
             ToolbarItem(placement: .topBarLeading) { self.dismissButton() }
@@ -82,6 +83,19 @@ private extension 📣ADView {
 #endif
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(isPresented: self.$showMenu) { 🛒InAppPurchaseMenu() }
+    }
+    private struct CenterTitle: ViewModifier {
+        func body(content: Content) -> some View {
+            #if os(iOS)
+            if #available(iOS 27.2, *) {
+                content.toolbarTitleAlignment(.center)
+            } else {
+                content
+            }
+            #elseif os(visionOS)
+            content
+            #endif
+        }
     }
     private func verticalLayout() -> some View {
         VStack(spacing: 16) {

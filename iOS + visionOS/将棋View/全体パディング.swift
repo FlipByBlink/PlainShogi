@@ -25,7 +25,7 @@ private extension 全体パディング {
             }
         }
         
-        @available(iOS 27.1, *)
+        @available(anyAppleOS 27.1, *)
         struct Duo向け: ViewModifier {
             var サイズ: CGFloat
             @Environment(\.toolbarVerticalEdge) var toolbarVerticalEdge
