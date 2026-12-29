@@ -12,7 +12,15 @@ struct 全体パディング: ViewModifier {
                 .padding(.bottom, 縦パディングサイズ)
                 .padding(.horizontal, 横パディングサイズ)
             #elseif os(visionOS)
-            content.padding(24)
+            var パディングサイズ: CGFloat {
+                switch max(proxy.size.width, proxy.size.height) {
+                    case ..<800: 24
+                    case 800..<1400: 32
+                    case 1400...: 48
+                    default: 24
+                }
+            }
+            content.padding(パディングサイズ)
             #endif
         }
     }
