@@ -3,6 +3,7 @@ import SwiftUI
 struct 全体パディング: ViewModifier {
     func body(content: Content) -> some View {
         GeometryReader { proxy in
+            #if os(iOS)
             let 縦パディングサイズ: CGFloat = proxy.size.height > 1000 ? 24 : 16
             let 横パディングサイズ: CGFloat = proxy.size.width > 1000 ? 24 : 16
             
@@ -10,22 +11,25 @@ struct 全体パディング: ViewModifier {
                 .modifier(Self.トップパディング(サイズ: 縦パディングサイズ))
                 .padding(.bottom, 縦パディングサイズ)
                 .padding(.horizontal, 横パディングサイズ)
+            #elseif os(visionOS)
+            content.padding(24)
+            #endif
         }
     }
 }
 
+#if os(iOS)
 private extension 全体パディング {
     struct トップパディング: ViewModifier {
         var サイズ: CGFloat
         func body(content: Content) -> some View {
-            if #available(anyAppleOS 27.1, *) {
+            if #available(iOS 27.1, *) {
                 content.modifier(Self.Duo向け(サイズ: self.サイズ))
             } else {
                 content.padding(.top, 16)
             }
         }
-        
-        @available(anyAppleOS 27.1, *)
+        @available(iOS 27.1, *)
         struct Duo向け: ViewModifier {
             var サイズ: CGFloat
             @Environment(\.toolbarVerticalEdge) var toolbarVerticalEdge
@@ -36,3 +40,4 @@ private extension 全体パディング {
         }
     }
 }
+#endif

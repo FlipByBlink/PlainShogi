@@ -277,7 +277,6 @@ extension 🗒️StaticInfo {
                     "MacCatalyst.swift",
                     "広告コンテンツ.swift",
                     "アプリ内課金ハンドラー.swift",
-                    "ユーザーレビュー依頼.swift",
                     "VisionOS向けウインドウサイズ.swift",
                     "VisionOS向けHoverEffect.swift",
                     "VisionOS向け暗転モード.swift",
