@@ -1552,16 +1552,6 @@
         }
       }
     },
-    "閉じる" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dismiss"
-          }
-        }
-      }
-    },
     "駒のサイズ" : {
       "localizations" : {
         "en" : {

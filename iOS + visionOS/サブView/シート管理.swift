@@ -44,22 +44,11 @@ private extension シート管理 {
 #endif
             }()
         ) {
-            Button {
+            Button(role: .close) {
                 モデル.表示中のシート = nil
                 システムフィードバック.軽め()
-            } label: {
-#if os(iOS)
-                Image(systemName: "chevron.down")
-                    .grayscale(1.0)
-#elseif os(visionOS)
-                Image(systemName: "xmark")
-#endif
             }
-            .accessibilityLabel("閉じる")
             .keyboardShortcut(.cancelAction)
-#if os(visionOS)
-            .buttonBorderShape(.circle)
-#endif
         }
     }
     private static func テキスト共有メニュー() -> some View {
