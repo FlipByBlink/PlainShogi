@@ -442,6 +442,9 @@
 		1DC91A9330E3748B00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */; };
 		1DC91A9430E374B600652A96 /* 全体パディング.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF533082630A001BB7E4 /* 全体パディング.swift */; };
 		1DC91A9530E374CE00652A96 /* 盤と手駒を配置.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF50308262FA001BB7E4 /* 盤と手駒を配置.swift */; };
+		1DC91AA030E38EB500652A96 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1DC91A9F30E38EB500652A96 /* AppIcon.icon */; };
+		1DC91AA130E38EB500652A96 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1DC91A9F30E38EB500652A96 /* AppIcon.icon */; };
+		1DC91AA230E38EB500652A96 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1DC91A9F30E38EB500652A96 /* AppIcon.icon */; };
 		F5091F892A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
 		F5091F8A2A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
 		F5091F8B2A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
@@ -907,6 +910,7 @@
 		1DB5EF50308262FA001BB7E4 /* 盤と手駒を配置.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "盤と手駒を配置.swift"; sourceTree = "<group>"; };
 		1DB5EF533082630A001BB7E4 /* 全体パディング.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "全体パディング.swift"; sourceTree = "<group>"; };
 		1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "旧バージョンのSharePlay不具合についてリンク.swift"; sourceTree = "<group>"; };
+		1DC91A9F30E38EB500652A96 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		F5019FD2296ABBBD007CB14D /* 雑多メモ.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "雑多メモ.md"; sourceTree = "<group>"; };
 		F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "局面プレビュー.swift"; sourceTree = "<group>"; };
 		F5091F8D2A0A1C4B003F8BB3 /* EnvironmentValues拡張.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EnvironmentValues拡張.swift"; sourceTree = "<group>"; };
@@ -1348,6 +1352,7 @@
 		16E2E11E2B6361AF0017A9A2 /* iOS */ = {
 			isa = PBXGroup;
 			children = (
+				1DC91A9F30E38EB500652A96 /* AppIcon.icon */,
 				16E2E13B2B63C37F0017A9A2 /* アプリアイコン.xcassets */,
 				F5BBEB662973A4040064F0EF /* Info.plist */,
 				F5C9FB00296CFF7A00B513D8 /* iOS.entitlements */,
@@ -1633,6 +1638,7 @@
 				1616685D2C08549F008BB921 /* PrivacyInfo.xcprivacy in Resources */,
 				169751072ADE7B3700443DE2 /* 🌐ADAppDescription.xcstrings in Resources */,
 				12D436A42865CD8400B707F5 /* Configuration.storekit in Resources */,
+				1DC91AA230E38EB500652A96 /* AppIcon.icon in Resources */,
 				16E2E1222B6375880017A9A2 /* 🌐AppStoreDescription.xcstrings in Resources */,
 				167FFC5A2B5E04BC006BC0A3 /* 🌐AboutApp.xcstrings in Resources */,
 				167FFC662B5E07D0006BC0A3 /* Localizable.xcstrings in Resources */,
@@ -1685,6 +1691,7 @@
 				169750F62ADE68AC00443DE2 /* Assets.xcassets in Resources */,
 				1616685F2C0854A1008BB921 /* PrivacyInfo.xcprivacy in Resources */,
 				167FFC682B5E07D0006BC0A3 /* Localizable.xcstrings in Resources */,
+				1DC91AA130E38EB500652A96 /* AppIcon.icon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1695,6 +1702,7 @@
 				1616685E2C0854A0008BB921 /* PrivacyInfo.xcprivacy in Resources */,
 				167FFC5B2B5E04BC006BC0A3 /* 🌐AboutApp.xcstrings in Resources */,
 				F5119B9D2A028FE10027A74C /* InfoPlist.strings in Resources */,
+				1DC91AA030E38EB500652A96 /* AppIcon.icon in Resources */,
 				167FFC672B5E07D0006BC0A3 /* Localizable.xcstrings in Resources */,
 				16688DE32B595F37004CE12B /* 音声アセット.xcassets in Resources */,
 				169750C12ADE671000443DE2 /* Assets.xcassets in Resources */,
