@@ -43,7 +43,7 @@ class アプリモデル: スーパークラス, ObservableObject {
     // ↓ SharePlay関連
     var サブスクリプションズ = Set<AnyCancellable>()
     var タスクス = Set<Task<Void, Never>>()
-    @Published var グループセッション: GroupSession<🄶roupActivity>?
+    @Published var グループセッション: GroupSession<PlainShogiGroupActivity>?
     var セッションメッセンジャー: GroupSessionMessenger?
     @Published var 参加人数: Int?
 #endif

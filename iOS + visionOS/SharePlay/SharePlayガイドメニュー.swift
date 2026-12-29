@@ -46,7 +46,7 @@ struct SharePlayガイドメニュー: View {
             Text("自分からSharePlayを開始する事もできます。アクティビティを起動したら友達にSharePlay参加を促しましょう。")
                 .padding(8)
             Button {
-                🄶roupActivity.アクティビティを起動する()
+                PlainShogiGroupActivity.アクティビティを起動する()
                 モデル.表示中のシート = nil
             } label: {
                 Label("アクティビティ「将棋盤」を起動する", systemImage: "power")

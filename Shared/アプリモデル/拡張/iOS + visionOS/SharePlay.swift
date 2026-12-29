@@ -4,7 +4,7 @@ import GroupActivities
 
 extension アプリモデル {
     func 新規GroupSessionを受信したら設定する() async {
-        for await 新規セッション in 🄶roupActivity.sessions() {
+        for await 新規セッション in PlainShogiGroupActivity.sessions() {
             self.駒の選択を解除する()
             self.局面.何も無い状態に変更する()
             self.グループセッション = 新規セッション
@@ -67,7 +67,7 @@ extension アプリモデル {
         if self.グループセッション != nil {
             self.グループセッション?.leave()
             self.グループセッション = nil
-            🄶roupActivity.アクティビティを起動する()
+            PlainShogiGroupActivity.アクティビティを起動する()
         }
     }
     func SharePlay中なら現在の局面を参加者に送信する() {
@@ -103,7 +103,7 @@ extension アプリモデル {
             @unknown default: "!想定外!"
         }
     }
-    private func visionOSでの立ち位置を設定(_ セッション: GroupSession<🄶roupActivity>) async {
+    private func visionOSでの立ち位置を設定(_ セッション: GroupSession<PlainShogiGroupActivity>) async {
 #if os(visionOS)
         await
         セッション

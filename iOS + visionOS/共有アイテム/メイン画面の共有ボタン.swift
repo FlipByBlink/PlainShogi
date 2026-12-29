@@ -44,7 +44,7 @@ private extension メイン画面の共有ボタン {
                     SentTransferredFile(画像書き出し.一時ファイルURL)
                 }
                 .suggestedFileName(画像書き出し.ファイル名)
-                GroupActivityTransferRepresentation { _ in 🄶roupActivity() }
+                GroupActivityTransferRepresentation { _ in PlainShogiGroupActivity() }
                 ProxyRepresentation { _ in try アイテム.プロキシ用のImage取得() }
             }
         }

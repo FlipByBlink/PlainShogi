@@ -1,7 +1,7 @@
 import GroupActivities
 import SwiftUI
 
-struct 🄶roupActivity: GroupActivity {
+struct PlainShogiGroupActivity: GroupActivity {
     var metadata: GroupActivityMetadata {
         var 値 = GroupActivityMetadata()
         値.title = .init(localized: "将棋盤を共有")
@@ -12,7 +12,7 @@ struct 🄶roupActivity: GroupActivity {
     }
 }
 
-extension 🄶roupActivity: Transferable {
+extension PlainShogiGroupActivity: Transferable {
     static func アクティビティを起動する() {
         Task {
             do {

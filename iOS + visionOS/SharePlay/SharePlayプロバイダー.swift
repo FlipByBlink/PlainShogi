@@ -5,7 +5,7 @@ struct SharePlayプロバイダー: ViewModifier {
         content
             .overlay(alignment: .bottom) {
                 ShareLink(
-                    item: 🄶roupActivity(),
+                    item: PlainShogiGroupActivity(),
                     preview: .init("将棋盤", icon: Image(.preview))
                 )
                 .hidden()

@@ -171,7 +171,7 @@ private struct SharingControllerボタン: View {
         .onChange(of: groupStateObserver.isEligibleForGroupSession) {
             if $1 {
                 if self.groupActivity準備完了 {
-                    🄶roupActivity.アクティビティを起動する()
+                    PlainShogiGroupActivity.アクティビティを起動する()
                     self.groupActivity準備完了 = false
                 }
             }
@@ -199,7 +199,7 @@ private struct SharingControllerボタン: View {
         }
         init?(_ groupActivity準備完了: Binding<Bool>) {
             do {
-                self.groupActivitySharingController = try GroupActivitySharingController(🄶roupActivity())
+                self.groupActivitySharingController = try GroupActivitySharingController(PlainShogiGroupActivity())
             } catch {
                 print("🚨", #line, error.localizedDescription)
                 return nil
