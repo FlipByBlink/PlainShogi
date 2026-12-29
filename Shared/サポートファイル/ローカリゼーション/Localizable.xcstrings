@@ -298,6 +298,26 @@
         }
       }
     },
+    "ver1.8以前のアプリでSharePlayが適切に動作しない不具合が発生していました。ver1.9で修正しました。SharePlayする際は全員のアプリを最新バージョンにアップデートしてください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An issue occurred where SharePlay did not work properly in app ver1.8 and earlier. A fix patch has been applied in ver1.9. Please update everyone's app to the latest version when using SharePlay."
+          }
+        }
+      }
+    },
+    "ver1.8以前の不具合について" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Issue in ver1.8 and earlier"
+          }
+        }
+      }
+    },
     "アクティビティ" : {
       "localizations" : {
         "en" : {

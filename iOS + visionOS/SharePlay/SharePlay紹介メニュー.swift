@@ -7,6 +7,7 @@ struct SharePlay紹介メニューリンク: View {
         NavigationLink {
             List {
                 self.概要セクション()
+                旧バージョンのSharePlay不具合についてリンク()
                 self.招待ボタン()
                 Section {
                     Text("FaceTime中にこのアプリを立ち上げると、アクティビティを起動することが出来ます。アクティビティを起動すると、通話相手のデバイスではSharePlay参加を促す通知が表示されます。")

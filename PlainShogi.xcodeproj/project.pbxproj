@@ -436,6 +436,12 @@
 		1DB5EF5630831F20001BB7E4 /* 盤と手駒を配置.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF50308262FA001BB7E4 /* 盤と手駒を配置.swift */; };
 		1DB5EF5730831F20001BB7E4 /* 全体パディング.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF533082630A001BB7E4 /* 全体パディング.swift */; };
 		1DB5EF5830831F20001BB7E4 /* SharePlayプロバイダー.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 160806002C0849350064FCB2 /* SharePlayプロバイダー.swift */; };
+		1DC91A9030E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */; };
+		1DC91A9130E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */; };
+		1DC91A9230E3747C00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */; };
+		1DC91A9330E3748B00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */; };
+		1DC91A9430E374B600652A96 /* 全体パディング.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF533082630A001BB7E4 /* 全体パディング.swift */; };
+		1DC91A9530E374CE00652A96 /* 盤と手駒を配置.swift in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1DB5EF50308262FA001BB7E4 /* 盤と手駒を配置.swift */; };
 		F5091F892A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
 		F5091F8A2A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
 		F5091F8B2A0A1466003F8BB3 /* 局面プレビュー.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */; };
@@ -530,6 +536,7 @@
 			dstPath = "📁SourceCode";
 			dstSubfolderSpec = 7;
 			files = (
+				1DC91A9230E3747C00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in CopyFiles */,
 				1DB5EF5630831F20001BB7E4 /* 盤と手駒を配置.swift in CopyFiles */,
 				1DB5EF5730831F20001BB7E4 /* 全体パディング.swift in CopyFiles */,
 				1DB5EF5830831F20001BB7E4 /* SharePlayプロバイダー.swift in CopyFiles */,
@@ -664,6 +671,9 @@
 			dstPath = "📁SourceCode";
 			dstSubfolderSpec = 7;
 			files = (
+				1DC91A9530E374CE00652A96 /* 盤と手駒を配置.swift in CopyFiles */,
+				1DC91A9430E374B600652A96 /* 全体パディング.swift in CopyFiles */,
+				1DC91A9330E3748B00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in CopyFiles */,
 				1D2853A52F093700002D6CC8 /* 局面関連.swift in CopyFiles */,
 				1D2853A62F093700002D6CC8 /* 局面の読み込みや復元.swift in CopyFiles */,
 				1D2853A72F093700002D6CC8 /* UIApplicationDelegate.swift in CopyFiles */,
@@ -896,6 +906,7 @@
 		1D2853B72F0B8ACE002D6CC8 /* watch_tv_w1200.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = watch_tv_w1200.png; sourceTree = "<group>"; };
 		1DB5EF50308262FA001BB7E4 /* 盤と手駒を配置.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "盤と手駒を配置.swift"; sourceTree = "<group>"; };
 		1DB5EF533082630A001BB7E4 /* 全体パディング.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "全体パディング.swift"; sourceTree = "<group>"; };
+		1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "旧バージョンのSharePlay不具合についてリンク.swift"; sourceTree = "<group>"; };
 		F5019FD2296ABBBD007CB14D /* 雑多メモ.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "雑多メモ.md"; sourceTree = "<group>"; };
 		F5091F882A0A1466003F8BB3 /* 局面プレビュー.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "局面プレビュー.swift"; sourceTree = "<group>"; };
 		F5091F8D2A0A1C4B003F8BB3 /* EnvironmentValues拡張.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EnvironmentValues拡張.swift"; sourceTree = "<group>"; };
@@ -1143,6 +1154,7 @@
 				169E41542AE1495600CFA307 /* SharePlay紹介メニュー.swift */,
 				16267B562B57FCED000CA8AD /* SharePlay用選択中の駒モデル.swift */,
 				160806002C0849350064FCB2 /* SharePlayプロバイダー.swift */,
+				1DC91A8F30E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift */,
 			);
 			path = SharePlay;
 			sourceTree = "<group>";
@@ -1775,6 +1787,7 @@
 				169750692ADDFCC100443DE2 /* GroupActivity.swift in Sources */,
 				169E41532AE1491900CFA307 /* SharePlayガイドメニュー.swift in Sources */,
 				16E2E1102B6358B10017A9A2 /* 駒テキスト.swift in Sources */,
+				1DC91A9030E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in Sources */,
 				16E2E1E92B6481F70017A9A2 /* 盤面のコマもしくはマス.swift in Sources */,
 				F57D6F0729FCD60D00EA0D79 /* シート管理.swift in Sources */,
 				F5C9FAFF296CF7BB00B513D8 /* 履歴メニュー.swift in Sources */,
@@ -1868,6 +1881,7 @@
 				16E2E16E2B63D8200017A9A2 /* ℹ️AboutApp.swift in Sources */,
 				16E2E1522B63D7D30017A9A2 /* 手前か対面か.swift in Sources */,
 				16E2E1842B63D8200017A9A2 /* 不具合フィードバックメニュー.swift in Sources */,
+				1DC91A9130E373DD00652A96 /* 旧バージョンのSharePlay不具合についてリンク.swift in Sources */,
 				16E2E1E32B647CD80017A9A2 /* 盤面のコマもしくはマス.swift in Sources */,
 				16E2E16B2B63D8200017A9A2 /* バックグラウンド時に駒選択を解除.swift in Sources */,
 				16E2E15E2B63D8200017A9A2 /* 増減モード.swift in Sources */,

@@ -10,6 +10,7 @@ struct SharePlayガイドメニュー: View {
             if !self.SharePlay中 {
                 self.事前準備完セクション()
                 self.アクティビティ参加誘導セクション()
+                旧バージョンのSharePlay不具合についてリンク()
                 self.アクティビティ起動誘導セクション()
             }
             self.ステータスセクション()

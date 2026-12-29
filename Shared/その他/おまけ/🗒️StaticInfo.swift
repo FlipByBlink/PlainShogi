@@ -122,6 +122,7 @@ extension 🗒️StaticInfo {
                     "SharePlay紹介メニュー.swift",
                     "SharePlay用選択中の駒モデル.swift",
                     "SharePlayプロバイダー.swift",
+                    "旧バージョンのSharePlay不具合についてリンク.swift",
                 ]
                 case .ドラッグアンドドロップ: [
                     "ドラッグ対象.swift",
@@ -247,6 +248,7 @@ extension 🗒️StaticInfo {
                     "SharePlay紹介メニュー.swift",
                     "SharePlay用選択中の駒モデル.swift",
                     "SharePlayプロバイダー.swift",
+                    "旧バージョンのSharePlay不具合についてリンク.swift",
                 ]
                 case .ドラッグアンドドロップ: [
                     "ドラッグ対象.swift",

@@ -200,7 +200,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "SharePlayが適切に動作しない不具合を修正しました。SharePlayする際は全員のアプリを最新バージョンにアップデートしてください。"
+            "value" : "SharePlayが適切に動作しない不具合を修正しました。SharePlayをする際は全員のアプリを最新バージョンにアップデートしてください。"
           }
         }
       }
