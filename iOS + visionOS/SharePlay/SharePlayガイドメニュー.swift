@@ -82,20 +82,20 @@ struct SharePlayガイドメニュー: View {
                     } label: {
                         Label("アクティビティを終了する", systemImage: "power.dotted")
                     }
-                } footer: {
-                    Text("アクティビティを終了すると、全員がアクティビティから離脱します。")
-                }
-                .confirmationDialog("アクティビティを終了しますか？",
-                                    isPresented: self.$終了確認ダイアログ表示,
-                                    titleVisibility: .visible) {
-                    Button(role: .destructive) {
-                        モデル.グループセッション?.end()
-                        システムフィードバック.エラー()
-                        モデル.表示中のシート = nil
-                    } label: {
-                        Label("はい、アクティビティを終了します", systemImage: "power.dotted")
+                    .confirmationDialog("アクティビティを終了しますか？",
+                                        isPresented: self.$終了確認ダイアログ表示,
+                                        titleVisibility: .visible) {
+                        Button(role: .destructive) {
+                            モデル.グループセッション?.end()
+                            システムフィードバック.エラー()
+                            モデル.表示中のシート = nil
+                        } label: {
+                            Label("はい、アクティビティを終了します", systemImage: "power.dotted")
+                        }
+                    } message: {
+                        Text("アクティビティを終了すると、全員がアクティビティから離脱します。")
                     }
-                } message: {
+                } footer: {
                     Text("アクティビティを終了すると、全員がアクティビティから離脱します。")
                 }
             }
