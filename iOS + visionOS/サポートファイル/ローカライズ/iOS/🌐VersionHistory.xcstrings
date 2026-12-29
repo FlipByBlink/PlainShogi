@@ -192,15 +192,39 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Applied a fix patch for the issue where SharePlay does not work. When using SharePlay, please update everyone's app to the latest version."
+          "variations" : {
+            "device" : {
+              "mac" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Applied a fix patch for the issue where SharePlay does not work. When using SharePlay, please update everyone's app to the latest version.\nSupport OS version 26.0+.\nChanged the specification so that tapping the selected piece again will deselect it instead of flipping it over."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Applied a fix patch for the issue where SharePlay does not work. When using SharePlay, please update everyone's app to the latest version.\nSupport OS version 26.0+."
+                }
+              }
+            }
           }
         },
         "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SharePlayが適切に動作しない不具合を修正しました。SharePlayをする際は全員のアプリを最新バージョンにアップデートしてください。"
+          "variations" : {
+            "device" : {
+              "mac" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "SharePlayが適切に動作しない不具合を修正しました。SharePlayをする際は全員のアプリを最新バージョンにアップデートしてください。\nサポートOSを26.0以上に変更。\n選択中の駒をもう一度タップした際に裏返すのではなく、選択解除するように仕様を変更。"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "SharePlayが適切に動作しない不具合を修正しました。SharePlayをする際は全員のアプリを最新バージョンにアップデートしてください。\nサポートOSを26.0以上に変更。"
+                }
+              }
+            }
           }
         }
       }
